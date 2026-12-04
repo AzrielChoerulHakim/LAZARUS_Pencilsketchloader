@@ -1,0 +1,333 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Ruang Garis",
+    "audience": "Calon klien Lazarus Dev yang ingin melihat contoh portofolio personal kreatif",
+    "primaryTask": "Melihat cara seorang ilustrator arsitektur dapat memperlihatkan proses dan karya visualnya",
+    "thesis": "Portofolio menjadi meja gambar digital: pengunjung dapat membandingkan garis dan volume dari satu geometri yang sama."
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "claim": "User requests a personal portfolio showcase in the locked pencil sketch repository, not a marketplace, with Indonesian copy and a differentiated palette.",
+      "source": "User instructions, 4 December 2026; current project context",
+      "status": "verified"
+    },
+    {
+      "id": "F2",
+      "claim": "The supplied Pencil Sketch Loader uses real DOM measurements, deterministic SVG strokes and a multi-phase reveal, originally in a dashboard.",
+      "source": "pencil-sketch-loader.zip src/App.tsx, src/components/plot-reveal/measure.ts, plot-reveal.tsx and timeline.ts; inspected directly",
+      "status": "verified"
+    },
+    {
+      "id": "F3",
+      "claim": "The showcase contains three newly generated architectural illustrations, with a matched sketch/volume pair from identical coordinates.",
+      "source": "index.html inline SVG; Rumah berhalaman, Ruang baca bertingkat and Paviliun terbuka",
+      "status": "verified"
+    },
+    {
+      "id": "F4",
+      "claim": "One Pexels photo by Ron Lach depicts an architect working at a desk; not the owner or author of this portfolio.",
+      "source": "https://www.pexels.com/photo/adult-man-sitting-and-drawing-9617374/ and https://www.pexels.com/license/; source and license checked 4 December 2026",
+      "status": "verified"
+    },
+    {
+      "id": "F5",
+      "claim": "No CV, actual commissioned building or real professional identity was supplied.",
+      "source": "User brief and original dashboard component archive",
+      "status": "verified"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "A",
+      "name": "Meja gambar",
+      "contentOrder": [
+        "Pengantar",
+        "Perbandingan proses",
+        "Tiga studi ruang",
+        "Profil",
+        "Kredit"
+      ],
+      "readingGrammar": "Sans humanis tegas, label teknis mono",
+      "media": "Aksonometri orisinal dan foto proses",
+      "interaction": "Measured pencil replay + paired scroll reveal",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Terpilih: membuat proses ilustrasi menjadi pengalaman utama."
+    },
+    {
+      "id": "B",
+      "name": "Buku sketsa",
+      "contentOrder": [
+        "Sampul",
+        "Sketsa berurutan",
+        "Profil"
+      ],
+      "readingGrammar": "Teks seperti catatan tangan, narasi pendek",
+      "media": "Lembaran sketsa monokrom",
+      "interaction": "Linear scroll",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Kurang memperlihatkan perubahan ke volume."
+    },
+    {
+      "id": "C",
+      "name": "Pameran maket",
+      "contentOrder": [
+        "Maket",
+        "Detail ruang",
+        "Profil"
+      ],
+      "readingGrammar": "Judul besar, keterangan minimal",
+      "media": "Volume visual utama",
+      "interaction": "Zoom spasial",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Menghilangkan peran sketsa sebagai konsep."
+    },
+    {
+      "id": "D",
+      "name": "Dossier profesi",
+      "contentOrder": [
+        "Profil",
+        "CV",
+        "Karya"
+      ],
+      "readingGrammar": "Hierarki dokumen padat",
+      "media": "Foto profil dan lampiran",
+      "interaction": "Anchor",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Tidak ada CV terverifikasi."
+    },
+    {
+      "id": "E",
+      "name": "Atlas ruang",
+      "contentOrder": [
+        "Indeks",
+        "Tipologi",
+        "Diagram",
+        "Profil"
+      ],
+      "readingGrammar": "Tipografi indeks dan peta",
+      "media": "Diagram berkelompok",
+      "interaction": "Filter tipologi",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Terlalu sedikit studi untuk filter."
+    },
+    {
+      "id": "F",
+      "name": "Jurnal proses",
+      "contentOrder": [
+        "Catatan",
+        "Gambar",
+        "Kesimpulan"
+      ],
+      "readingGrammar": "Prosa dan margin notes",
+      "media": "Gambar tahap per tahap",
+      "interaction": "Accordion",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Membutuhkan catatan autentik yang tidak tersedia."
+    },
+    {
+      "id": "G",
+      "name": "Papan presentasi",
+      "contentOrder": [
+        "Satu proyek",
+        "Potongan",
+        "Aksonometri",
+        "Profil"
+      ],
+      "readingGrammar": "Label teknis padat",
+      "media": "Papan berskala",
+      "interaction": "Pan horizontal",
+      "evidenceIds": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "Berisiko memaksa zoom dan sulit dibaca di ponsel."
+    }
+  ],
+  "selection": {
+    "conceptId": "A",
+    "reason": "Pencil Sketch Loader mempunyai hubungan konkret dengan pekerjaan ilustrator, bukan animasi dekoratif."
+  },
+  "signature": {
+    "description": "Measured DOM pencil overlay and a matching sketch-to-volume comparison; native scroll and direct slider.",
+    "evidenceIds": [
+      "F2",
+      "F3"
+    ],
+    "benefit": "Shows actual page geometry and lets the visitor inspect the visual transformation.",
+    "fallback": "Content never blocked; full static figures without JS; slider on compact/reduced-motion; optional animation replay."
+  },
+  "decisions": [
+    {
+      "description": "New visual identity mineral green, dark forest and oxide orange, rather than warm fashion or electric blue.",
+      "evidenceIds": [
+        "F1",
+        "F3"
+      ],
+      "tradeoff": "Quiet material tones support diagram legibility; orange limited to action and emphasis."
+    },
+    {
+      "description": "Three original conceptual axonometric studies, one credited photo of the drawing process.",
+      "evidenceIds": [
+        "F3",
+        "F4",
+        "F5"
+      ],
+      "tradeoff": "No false portfolio attribution or claims of constructed buildings."
+    }
+  ],
+  "avoid": [
+    "Fake loading delay",
+    "Original dashboard UI",
+    "Marketplace cards",
+    "Decorative drafting labels without meaning",
+    "Fictitious credentials"
+  ],
+  "comparison": {
+    "projects": [
+      "Halfmile",
+      "MØDE"
+    ],
+    "note": "Ruang Garis is a drawing desk and controlled transformation, distinct from photo editorials; no rendered comparative review yet."
+  },
+  "typography": {
+    "spec": "TYPE_SPEC.md",
+    "contentSource": "Actual Indonesian draft in index.html",
+    "specimens": [
+      {
+        "id": "A",
+        "path": "type-specimens.html",
+        "content": "Ruang bermula dari garis. Mengamati bentuk, cahaya, dan jarak melalui gambar arsitektur. Sebuah portofolio ilustrasi yang memperlihatkan cara sebuah gagasan tumbuh menjadi ruang. Lihat studi ruang."
+      },
+      {
+        "id": "B",
+        "path": "type-specimens.html",
+        "content": "Ruang bermula dari garis. Mengamati bentuk, cahaya, dan jarak melalui gambar arsitektur. Sebuah portofolio ilustrasi yang memperlihatkan cara sebuah gagasan tumbuh menjadi ruang. Lihat studi ruang."
+      },
+      {
+        "id": "C",
+        "path": "type-specimens.html",
+        "content": "Ruang bermula dari garis. Mengamati bentuk, cahaya, dan jarak melalui gambar arsitektur. Sebuah portofolio ilustrasi yang memperlihatkan cara sebuah gagasan tumbuh menjadi ruang. Lihat studi ruang."
+      }
+    ],
+    "chosenId": "B",
+    "reason": "Sans display with compact, readable technical labels; no fashion serif.",
+    "fontRights": "IBM Plex Sans and IBM Plex Mono SIL OFL 1.1, confirmed via official Google Fonts OFL files; optional web delivery.",
+    "fallback": "Arial and Consolas/system monospace."
+  },
+  "voice": {
+    "spec": "TONE_OF_VOICE.md",
+    "language": "Indonesian (id-ID)",
+    "tone": "editorial-intellectual",
+    "audience": "Pengunjung Indonesia dan calon klien portofolio",
+    "pronouns": "Netral; tidak mengklaim pengalaman pribadi orang pada foto",
+    "rationale": "Konkret dan tenang; menjelaskan bentuk, cahaya, bidang, sketsa dan ruang melalui kalimat alami.",
+    "source": "User request and original conceptual illustrations",
+    "evidenceIds": [
+      "F1",
+      "F3",
+      "F5"
+    ],
+    "preferred": [
+      "garis",
+      "bidang",
+      "ruang",
+      "cahaya",
+      "volume",
+      "sketsa"
+    ],
+    "avoid": [
+      "kelas dunia",
+      "terpercaya",
+      "inovatif",
+      "jasa terbaik",
+      "proyek nyata"
+    ],
+    "samples": [
+      {
+        "role": "opening",
+        "text": "Ruang bermula dari garis."
+      },
+      {
+        "role": "evidence",
+        "text": "Satu gambar, dua keadaan."
+      },
+      {
+        "role": "action",
+        "text": "Lihat studi ruang"
+      }
+    ],
+    "approval": "editorial-draft"
+  },
+  "mobile": {
+    "spec": "MOBILE_VISUAL_QA.md",
+    "readingOrder": "Header, introduction, hero drawing, comparison, explanation, three studies, profile and credits",
+    "illustrationPolicy": "Complete SVG viewBox in normal flow, no overlay on text except temporary measured decorative outlines with no pointer events.",
+    "motionFallback": "No timed gate. Mobile and reduced motion use direct range control, no sticky scroll. No-JS shows both complete illustrations.",
+    "riskAreas": [
+      "Masthead at 320px",
+      "Sticky stage height",
+      "Pointer and keyboard range",
+      "Responsive plot geometry",
+      "Photo crop and network failure"
+    ],
+    "sections": [
+      "hero",
+      "proses",
+      "karya",
+      "profil"
+    ]
+  },
+  "qa": {
+    "commit": "",
+    "environment": "Source inspection only; automated browser workflow configured, visual/manual review pending",
+    "screenshots": [],
+    "mobileInspections": [],
+    "checks": [],
+    "reviews": [],
+    "independentReview": {
+      "status": "not-tested",
+      "notes": "Independent review pending."
+    }
+  }
+}

@@ -1,0 +1,3 @@
+# Tipografi
+
+Tiga spesimen monokrom dengan copy identik tersedia di type-specimens.html. A Arial tenang; B IBM Plex Sans tegas (terpilih, huruf sans humanis sesuai meja gambar); C IBM Plex Mono teknis (terlalu padat untuk judul dan prosa). IBM Plex Sans 400–700, IBM Plex Mono 400–500. Body 1rem/1.65. Display responsif, judul dapat membungkus. Lisensi SIL OFL 1.1 diverifikasi melalui https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/OFL.txt dan https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/OFL.txt . Google Fonts opsional, fallback Arial/Consolas. Bahasa Indonesia. Rendered type review belum dilakukan.

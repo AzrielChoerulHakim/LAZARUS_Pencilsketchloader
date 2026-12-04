@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "Ruang Garis",
+    "audience": "Pengunjung portofolio",
+    "readerJobs": [
+      "compare-artifacts",
+      "study-transformation"
+    ],
+    "constraints": "Native scroll; no forced waiting; slider can override automatic scroll; same-coordinate conceptual illustrations",
+    "baseline": "semantic-document"
+  },
+  "evidence": [
+    {
+      "id": "F3",
+      "tag": "paired-authentic-assets",
+      "source": "Original matched sketch/volume SVG pair in index.html; conceptual, not constructed buildings"
+    }
+  ],
+  "selections": [
+    {
+      "systemId": "before-after-wipe",
+      "role": "dominant",
+      "evidenceIds": [
+        "F3"
+      ],
+      "reason": "The same geometry can be compared directly in line and volume states.",
+      "fallback": "Native slider on compact/reduced-motion; complete separate static figures without JS."
+    }
+  ],
+  "rejected": [
+    {
+      "systemId": "depth-parallax-theatre",
+      "reason": "No need to simulate extra motion beyond the actual transformation."
+    }
+  ],
+  "qa": {
+    "reviewedCommit": "",
+    "environment": "Automated workflow configured; pending evidence",
+    "checks": []
+  }
+}

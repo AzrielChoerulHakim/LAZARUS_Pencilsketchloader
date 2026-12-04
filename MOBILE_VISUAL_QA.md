@@ -1,0 +1,3 @@
+# Komposisi mobile
+
+Hero copy sebelum ilustrasi, gambar SVG utuh tanpa overlap. Pada <=960 atau tinggi <700, tidak ada sticky atau scroll scrub; slider tetap bisa dipakai. Reduced motion meniadakan animasi gambar ulang dan scroll scrub. No JS menampilkan kedua gambar lengkap. Kontrol keyboard native range; plot overlay pointer-events none dan dibersihkan setelah animasi atau resize. Browser QA mencakup 320/390 per bagian, 640/768/1024/1440, landscape, keyboard, no-JS, reduced motion, reverse scroll, fallback font, text spacing dan zoom. Pemeriksaan manual, perangkat fisik dan validasi CDN belum dilakukan.

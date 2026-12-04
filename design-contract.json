@@ -36,6 +36,12 @@
       "claim": "No CV, actual commissioned building or real professional identity was supplied.",
       "source": "User brief and original dashboard component archive",
       "status": "verified"
+    },
+    {
+      "id": "F6",
+      "claim": "Pengguna menolak palet krem berulang dan menghendaki pembeda visual yang lebih jelas.",
+      "source": "Instruksi terbaru pengguna, 4 Desember 2026",
+      "status": "verified"
     }
   ],
   "concepts": [
@@ -199,12 +205,13 @@
   },
   "decisions": [
     {
-      "description": "New visual identity mineral green, dark forest and oxide orange, rather than warm fashion or electric blue.",
+      "description": "Night drafting identity: deep aubergine canvas #20172F, violet section #5334A1, cool lavender ink #F2E9FF, tangerine accents #FFAB61. Recolor original SVG drawings to a matching dark drafting board; no cream.",
       "evidenceIds": [
         "F1",
-        "F3"
+        "F3",
+        "F6"
       ],
-      "tradeoff": "Quiet material tones support diagram legibility; orange limited to action and emphasis."
+      "tradeoff": "Dark drawing surfaces replace paper-like treatment; readable labels and action contrast prioritized."
     },
     {
       "description": "Three original conceptual axonometric studies, one credited photo of the drawing process.",
@@ -320,7 +327,7 @@
   },
   "qa": {
     "commit": "",
-    "environment": "Source inspection only; automated browser workflow configured, visual/manual review pending",
+    "environment": "Palette revision: static contrast checked, rendered review pending",
     "screenshots": [],
     "mobileInspections": [],
     "checks": [],

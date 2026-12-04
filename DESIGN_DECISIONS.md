@@ -38,3 +38,6 @@ Satu proyek → Potongan → Aksonometri → Profil
 Label teknis padat. Papan berskala. Pan horizontal. Berisiko memaksa zoom dan sulit dibaca di ponsel.
 
 Pilih A. Signature: sketsa ulang overlay dari bounding rect dan text range serta gambar pasangan dari geometri yang sama. S11 before-after wipe, interaksi scroll desktop dan range yang dapat mengambil alih. Tidak ada scroll lock atau loading gate. Palet mineral green #DCE6D4, forest #183A34, oxide #A83C1F. Bahasa Indonesia. Semua studi fiktif dan orisinal, foto dengan kredit. Design/release validators dan audit visual manual belum dijalankan.
+
+## Revisi palet (menggantikan palet sebelumnya)
+Night Drafting: #20172F aubergine gelap, #5334A1 violet, #F2E9FF lavender terang, #FFAB61 tangerine. Seluruh gambar aksonometri diwarnai ulang mengikuti papan gambar gelap; bukan hanya latar website. Struktur, teks, geometri dan interaksi dipertahankan. Kontras statis: teks utama 14.59:1; teks sekunder 9.18:1; aksen 9.18:1; caption 7.88:1; profil 7.45:1; footer 7.87:1; label ilustrasi 9.96:1. Review rendering masih diperlukan.

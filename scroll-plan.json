@@ -1,42 +1,59 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Ruang Garis",
-    "audience": "Pengunjung portofolio",
+    "name": "Pencil Sketch Loader demo",
+    "audience": "Visitors exploring a fictional creative portfolio demonstration",
     "readerJobs": [
       "compare-artifacts",
       "study-transformation"
     ],
-    "constraints": "Native scroll; no forced waiting; slider can override automatic scroll; same-coordinate conceptual illustrations",
+    "constraints": "Preserve original interaction, native semantic document flow and transparent source credits.",
     "baseline": "semantic-document"
   },
   "evidence": [
     {
-      "id": "F3",
-      "tag": "paired-authentic-assets",
-      "source": "Original matched sketch/volume SVG pair in index.html; conceptual, not constructed buildings"
+      "id": "source-current",
+      "claim": "Original matched sketch/volume SVG studies in index.html",
+      "source": "index.html, existing implementation at pinned baseline",
+      "status": "verified",
+      "tags": [
+        "paired-authentic-assets"
+      ]
     }
   ],
   "selections": [
     {
       "systemId": "before-after-wipe",
-      "role": "dominant",
       "evidenceIds": [
-        "F3"
+        "source-current"
       ],
-      "reason": "The same geometry can be compared directly in line and volume states.",
-      "fallback": "Native slider on compact/reduced-motion; complete separate static figures without JS."
+      "why": "Existing range control directly compares the same architectural geometry.",
+      "readerBenefit": "Visitors can see how matching line and volume compositions differ without leaving the page.",
+      "implementation": "Existing set function synchronizes wipe, native range and output; manual input disables automatic follow.",
+      "stateSource": "One state derives from range input or scroll when follow mode is active.",
+      "sourceBasis": "authorized-implementation-inspected",
+      "sourceDescription": "Existing demo index.html source, CSS and JavaScript inspected; no newly borrowed code.",
+      "rejectionConsidered": "Do not add parallax, scroll lock or unrelated animated artwork.",
+      "nonTransferable": [
+        "Original third-party brand and typography",
+        "Original third-party artwork and exact spatial composition"
+      ],
+      "fallback": {
+        "noJs": "Complete static paired illustrations remain in document flow.",
+        "reducedMotion": "No automatic follow; native range can still compare layers.",
+        "mobile": "Compact layout retains native range with normal flow and no forced pin."
+      }
     }
   ],
   "rejected": [
     {
-      "systemId": "depth-parallax-theatre",
-      "reason": "No need to simulate extra motion beyond the actual transformation."
+      "systemId": "horizontal-editorial-gallery",
+      "reason": "Do not add parallax, scroll lock or unrelated animated artwork."
     }
   ],
   "qa": {
     "reviewedCommit": "",
-    "environment": "Automated workflow configured; pending evidence",
+    "environment": "Pending current visual QA; historical evidence not asserted",
     "checks": []
   }
 }

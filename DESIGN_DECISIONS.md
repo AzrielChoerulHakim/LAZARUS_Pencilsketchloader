@@ -41,3 +41,17 @@ Pilih A. Signature: sketsa ulang overlay dari bounding rect dan text range serta
 
 ## Revisi palet (menggantikan palet sebelumnya)
 Night Drafting: #20172F aubergine gelap, #5334A1 violet, #F2E9FF lavender terang, #FFAB61 tangerine. Seluruh gambar aksonometri diwarnai ulang mengikuti papan gambar gelap; bukan hanya latar website. Struktur, teks, geometri dan interaksi dipertahankan. Kontras statis: teks utama 14.59:1; teks sekunder 9.18:1; aksen 9.18:1; caption 7.88:1; profil 7.45:1; footer 7.87:1; label ilustrasi 9.96:1. Review rendering masih diperlukan.
+
+
+## Visual polish — 2026-12-17
+Make architectural drawing the dominant evidence; refine drawing sheet and caption proportions.
+Retain the established palette, font families, source attribution, content and all existing interaction logic. This is a scoped composition revision, not a catalogue identity change.
+
+### Source delivery — 2026-12-17
+Owner explicitly requested direct main source commit on 2026-12-17 after being informed of incomplete predeployment QA; not a release-ready certification. Automatic deployment may follow.
+
+- Scoped core geometry and interaction passed at 320, 390, 1440 and 844x390; mobile reverse, text resize, spacing and reduced-motion checks passed.
+- Formal predeployment gate incomplete; no independent visual verification or full release sign-off.
+- User explicitly instructed direct main source commit despite disclosed gaps.
+- Existing test reported photo false at 640, 768 and 844px.
+- Rollback baseline: `36d72ea13433e811b15991c1ae098f6218feb6c0`. Revert the polish commit rather than force-push.
